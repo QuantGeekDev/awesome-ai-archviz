@@ -83,10 +83,10 @@ File formats and editors that store the building as data an agent can read and e
 - [3D New Era AI](https://github.com/leandrodaf/3d-new-era-ai) `Apache-2.0` - Home design and floor plan editor in Rust with a built-in MCP server, so an agent can draw walls and furnish rooms.
 - [OpenConstructionDesign](https://github.com/datadrivenconstruction/OpenConstructionDesign) `AGPL-3.0` - CAD-BIM editor in Rust with IFC import and export, MCP and Lua scripting.
 - [MutinyBIM](https://github.com/permitzip/mutinybim) `Apache-2.0` - Building model engine with a script-first tool server, so people and agents edit the same model.
-- [OpenCalque](https://github.com/laurent512/opencalque) `MIT` - 2D architectural editor with a Figma-like interface and a local CLI for agent workflows.
-- [Aedifex](https://github.com/TangSY/aedifex) `MIT` - 3D architectural editor with an assistant that builds walls, doors, windows and furniture from natural language.
+- [OpenCalque](https://github.com/laurent512/opencalque) `MIT` - Architectural 2D editor with a Figma-like interface and a local CLI for agent workflows.
+- [Aedifex](https://github.com/TangSY/aedifex) `MIT` - Architectural 3D editor with an assistant that builds walls, doors, windows and furniture from natural language.
 - [BimDown](https://github.com/NovaShang/BimDown) `MIT` - Plain-text BIM format: a building as a folder of CSV tables and GeoJSON geometry that agents can edit, diff and query with SQL.
-- [openPlan3D](https://github.com/laanlabs/openPlan3D) `MIT` - 2D and 3D floor plan editor built with SvelteKit and Three.js.
+- [openPlan3D](https://github.com/laanlabs/openPlan3D) `MIT` - Floor plan editor in 2D and 3D, built with SvelteKit and Three.js.
 - [Arcada](https://github.com/mehanix/arcada) `Apache-2.0` - Floor plan creator and interior design tool built with React and Pixi.js.
 - [House Planner](https://github.com/egmalt/house-planner) `MIT` - Self-hosted true-scale 2D and 3D house planner with services layouts and a priced bill of materials.
 - [blueprint3d-modern](https://github.com/charmlinn/blueprint3d-modern) `MIT` - TypeScript rewrite of the blueprint3d floor planner.
@@ -212,18 +212,18 @@ Servers that let an agent operate a design tool directly.
 
 Skill packs that teach coding agents such as Claude Code, Codex and Cursor a domain workflow.
 
-- [Blender Skills](https://github.com/arjun988/blender-skills) `MIT` - 94 Blender skills covering a pipeline from blockout to engine export.
+- [Blender Skills](https://github.com/arjun988/blender-skills) `MIT` - Set of 94 Blender skills covering a pipeline from blockout to engine export.
 - [blender-skills (EL4CTEO)](https://github.com/EL4CTEO/blender-skills) `MIT` - Blender 5.3 workflows as agent skills: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-- [DDC Skills](https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction) `MIT` - 221 skills for BIM analysis, cost estimation, scheduling and document control.
+- [DDC Skills](https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction) `MIT` - Collection of 221 skills for BIM analysis, cost estimation, scheduling and document control.
 - [OmniAiLab AI Architect](https://github.com/tomatoparkdao/omniailab-ai-architect) `MIT` - End-to-end architecture and interior design skill, from brief and concept to DXF drawings, 3D models and quantities (Chinese and English).
 - [Gridline](https://github.com/MakeItEzzz555/Gridline) `MIT` - Portable skills, subagents and plugins for architecture and AEC workflows.
-- [Blender, Bonsai, IfcOpenShell and Sverchok skills](https://github.com/Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package) `MIT` - 73 Claude skills for AEC Python development.
-- [That Open skills](https://github.com/Impertio-Studio/ThatOpen-Claude-Skill-Package) `MIT` - 18 Claude Code skills for building web BIM applications on That Open Engine.
-- [Speckle skills](https://github.com/Impertio-Studio/Speckle-Claude-Skill-Package) `MIT` - 25 Claude skills for the Speckle data platform.
+- [Blender, Bonsai, IfcOpenShell and Sverchok skills](https://github.com/Impertio-Studio/Blender-Bonsai-ifcOpenshell-Sverchok-Claude-Skill-Package) `MIT` - Set of 73 Claude skills for AEC Python development.
+- [That Open skills](https://github.com/Impertio-Studio/ThatOpen-Claude-Skill-Package) `MIT` - Set of 18 Claude Code skills for building web BIM applications on That Open Engine.
+- [Speckle skills](https://github.com/Impertio-Studio/Speckle-Claude-Skill-Package) `MIT` - Set of 25 Claude skills for the Speckle data platform.
 - [ArchSight AIOS](https://github.com/ArchSightLabs/archsight-aios) `Apache-2.0` - Skills, workflows and a multi-agent toolkit for BIM, IFC and retrieval in building-industry work (Chinese and English).
 - [revit-skills](https://github.com/Nice3point/revit-skills) `MIT` - Agent skills for Revit add-in development.
-- [interior-design-skills](https://github.com/liuqing0224/interior-design-skills) `no license` - 15 interior design skills from brief and layout to drawings, budget and review (Chinese).
-- [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) `CC-BY-4.0` - 28 skills for estimating, architecture, rendering, scheduling and site work.
+- [interior-design-skills](https://github.com/liuqing0224/interior-design-skills) `no license` - Set of 15 interior design skills from brief and layout to drawings, budget and review (Chinese).
+- [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) `CC-BY-4.0` - Set of 28 skills for estimating, architecture, rendering, scheduling and site work.
 - [arch-render](https://github.com/dakhlallah/arch-render) `MIT` - Architectural skills for Codex covering rendering, plan-to-3D, materials and reviews.
 
 ## BIM and computational design
@@ -255,7 +255,7 @@ Tools where geometry is written as code, so a language model can write it too.
 - [build123d](https://github.com/gumyr/build123d) `Apache-2.0` - Python CAD programming library.
 - [OpenSCAD](https://github.com/openscad/openscad) `GPL-2.0` - Script-based solid 3D modeler.
 - [FreeCAD](https://github.com/FreeCAD/FreeCAD) `LGPL-2.1` - Parametric 3D modeler with a Python API.
-- [LibreCAD](https://github.com/LibreCAD/LibreCAD) `GPL-2.0` - 2D CAD application that reads and writes DXF and DWG.
+- [LibreCAD](https://github.com/LibreCAD/LibreCAD) `GPL-2.0` - Drafting application for 2D CAD that reads and writes DXF and DWG.
 - [ezdxf](https://github.com/mozman/ezdxf) `MIT` - Python interface to DXF, a common way for agents to emit 2D drawings.
 - [brepjs](https://github.com/andymai/brepjs) `Apache-2.0` - CAD in TypeScript with exact B-Rep solids on OpenCascade, built for agents to write and check parts.
 - [Multi-Agent CAD](https://github.com/Pan-Chera/Multi-Agent-CAD) `MIT` - Multi-agent framework for text-to-CAD generation.
@@ -311,7 +311,7 @@ Sun, daylight, energy and structural analysis.
 - [pvlib python](https://github.com/pvlib/pvlib-python) `BSD-3-Clause` - Functions for simulating the performance of photovoltaic systems.
 - [eppy](https://github.com/santoshphilip/eppy) `MIT` - Python scripting for EnergyPlus input files.
 - [City Energy Analyst](https://github.com/architecture-building-systems/CityEnergyAnalyst) `MIT` - Urban building energy modeling for low-carbon districts.
-- [Pynite](https://github.com/JWock82/Pynite) `MIT` - 3D structural finite element library for Python.
+- [Pynite](https://github.com/JWock82/Pynite) `MIT` - Structural finite element library for 3D analysis in Python.
 - [OpenSees](https://github.com/OpenSees/OpenSees) `custom license` - Framework for structural and earthquake engineering simulation.
 
 ## Datasets
