@@ -69,6 +69,7 @@ Turn listing photos, phone video or laser scans into cameras, depth, point cloud
 - [RoomFormer](https://github.com/ywyue/RoomFormer) `MIT` - Single-stage floor plan reconstruction from point clouds, output as room polygons.
 - [HorizonNet](https://github.com/sunset1995/HorizonNet) `MIT` - Estimates room layout from a single 360° panorama.
 - [floorplan-to-3d](https://github.com/Yytsi/floorplan-to-3d) `MIT` - Segments floor plans with a network trained on CubiCasa5k, then extrudes walls, doors and windows for a browser viewer.
+- [TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad) `AGPL-3.0` - Browser-based 2D/3D architectural floor plan CAD with AI sketch/PDF tracing, layered AutoCAD R12 DXF import/export, vector PDF blueprints, and watertight 3D-print STL export.
 
 ### Scan to BIM
 
