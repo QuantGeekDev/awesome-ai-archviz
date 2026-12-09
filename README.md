@@ -321,6 +321,7 @@ Training and evaluation data for plans and interiors.
 
 - [CubiCasa5k](https://github.com/CubiCasa/CubiCasa5k) `non-commercial` - Floor plan image dataset with annotations and a parsing model.
 - [Structured3D](https://github.com/bertjiazheng/Structured3D) `MIT` - Large photo-realistic synthetic dataset for structured 3D modeling of interiors.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) `CC0-1.0` - Open catalog of 8,500+ downloadable CC0 1.0 GLB 3D models (furniture, interiors, props across 38 categories) with a public JSON feed.
 
 ## Related lists
 
