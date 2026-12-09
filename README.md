@@ -225,6 +225,7 @@ Skill packs that teach coding agents such as Claude Code, Codex and Cursor a dom
 - [interior-design-skills](https://github.com/liuqing0224/interior-design-skills) `no license` - Set of 15 interior design skills from brief and layout to drawings, budget and review (Chinese).
 - [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) `CC-BY-4.0` - Set of 28 skills for estimating, architecture, rendering, scheduling and site work.
 - [arch-render](https://github.com/dakhlallah/arch-render) `MIT` - Architectural skills for Codex covering rendering, plan-to-3D, materials and reviews.
+- [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) `MIT` - Agent skills for building and verifying interactive Three.js and WebGL 3D scenes (pairs with [mint-threejs-qa](https://github.com/mintdotgg/mint-threejs-qa)).
 
 ## BIM and computational design
 
@@ -320,6 +321,7 @@ Training and evaluation data for plans and interiors.
 
 - [CubiCasa5k](https://github.com/CubiCasa/CubiCasa5k) `non-commercial` - Floor plan image dataset with annotations and a parsing model.
 - [Structured3D](https://github.com/bertjiazheng/Structured3D) `MIT` - Large photo-realistic synthetic dataset for structured 3D modeling of interiors.
+- [Mint Free 3D Models](https://mint.gg/free-3d-models) `CC0-1.0` - Open catalog of 8,500+ downloadable CC0 1.0 GLB 3D models (furniture, interiors, props across 38 categories) with a public JSON feed.
 
 ## Related lists
 
