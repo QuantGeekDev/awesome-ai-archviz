@@ -225,6 +225,7 @@ Skill packs that teach coding agents such as Claude Code, Codex and Cursor a dom
 - [interior-design-skills](https://github.com/liuqing0224/interior-design-skills) `no license` - Set of 15 interior design skills from brief and layout to drawings, budget and review (Chinese).
 - [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) `CC-BY-4.0` - Set of 28 skills for estimating, architecture, rendering, scheduling and site work.
 - [arch-render](https://github.com/dakhlallah/arch-render) `MIT` - Architectural skills for Codex covering rendering, plan-to-3D, materials and reviews.
+- [Grasshopper Site Ranker](https://github.com/tjwnsdhfz/grasshopper-site-ranker) `MIT` - Codex skill for generating housing layouts in Grasshopper and comparing ranked 3D massing options in a licensed copy of Rhino 8 for Windows.
 
 ## BIM and computational design
 
