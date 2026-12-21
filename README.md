@@ -116,6 +116,7 @@ Lay out furniture, generate whole rooms, and produce the 3D assets to fill them.
 - [Hunyuan3D 2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) `custom license` - High-resolution textured 3D asset generation; the license excludes the EU, UK and South Korea.
 - [TripoSR](https://github.com/VAST-AI-Research/TripoSR) `MIT` - Fast 3D object reconstruction from a single image.
 - [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) `custom license` - Reconstructs objects in a photo in 3D.
+- [Tripo MCP](https://github.com/AceDataCloud/TripoMCP) `MIT` - Generates furniture props from reference photos and exports glTF or OBJ through a metered Tripo API.
 
 ## MCP servers
 
