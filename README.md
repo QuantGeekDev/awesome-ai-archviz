@@ -214,6 +214,7 @@ Skill packs that teach coding agents such as Claude Code, Codex and Cursor a dom
 
 - [Blender Skills](https://github.com/arjun988/blender-skills) `MIT` - Set of 94 Blender skills covering a pipeline from blockout to engine export.
 - [blender-skills (EL4CTEO)](https://github.com/EL4CTEO/blender-skills) `MIT` - Blender 5.3 workflows as agent skills: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- [Horrd](https://github.com/naurunnahansa/horrd-plugin) `MIT` - Helps Claude Code and Codex select CC0 furniture for interior scenes by comparing dimensions, triangle counts and GLB file sizes.
 - [DDC Skills](https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction) `MIT` - Collection of 221 skills for BIM analysis, cost estimation, scheduling and document control.
 - [OmniAiLab AI Architect](https://github.com/tomatoparkdao/omniailab-ai-architect) `MIT` - End-to-end architecture and interior design skill, from brief and concept to DXF drawings, 3D models and quantities (Chinese and English).
 - [Gridline](https://github.com/MakeItEzzz555/Gridline) `MIT` - Portable skills, subagents and plugins for architecture and AEC workflows.
