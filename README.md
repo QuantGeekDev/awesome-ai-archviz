@@ -276,6 +276,7 @@ Diffusion and physically based renderers, plus add-ons that connect them to Blen
 - [BlendLuxCore](https://github.com/LuxCoreRender/BlendLuxCore) `GPL-3.0` - Blender integration for the LuxCore physically based renderer.
 - [Mitsuba 3](https://github.com/mitsuba-renderer/mitsuba3) `BSD-3-Clause` - Research-oriented forward and inverse renderer.
 - [ArchViz-Lite](https://github.com/yui277/ArchViz-Lite) `non-commercial` - Lightweight WebGL archviz tool built on Three.js with AI features.
+- [MartLLM](https://github.com/AL-Global-Org/martllm-mcp-local) `MIT` - Pay-per-render API and MCP server for image, video and 3D models, quoting each render's cost ceiling before it runs; client MIT, service closed and paid.
 
 ## Splats and walkthroughs
 
